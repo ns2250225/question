@@ -1,0 +1,54 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Node
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs
+*.njsproj
+*.sln
+*.sw?
+
+# Tauri & Rust
+src-tauri/target/
+src-tauri/gen/
+src-tauri/wixTools/
+# Cargo.lock is usually tracked for applications, but target should be ignored.
+
+# Database
+# 忽略 SQLite 本地数据库文件，防止提交用户隐私数据
+*.db
+*.db-shm
+*.db-wal
+question_mind.db
+question_mind.db-shm
+question_mind.db-wal
+
+# Environment Variables
+.env
+.env.*
+!.env.example
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
